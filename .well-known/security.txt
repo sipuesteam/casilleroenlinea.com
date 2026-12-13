@@ -1,0 +1,5 @@
+# Casillero en Línea — divulgación de seguridad
+# El canal de contacto de seguridad se publicará aquí cuando esté verificado.
+Policy: https://casilleroenlinea.com/privacidad.html
+Preferred-Languages: es, en
+Expires: 2027-12-31T00:00:00.000Z
