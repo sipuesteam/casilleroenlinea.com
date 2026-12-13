@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tarifas y calculadora — Casillero en Línea</title>
+<meta name="description" content="Calculadora de peso volumétrico y facturable con tarifas de ejemplo editables. Estima tu envío internacional antes de comprar.">
+<link rel="canonical" href="https://casilleroenlinea.com/tarifas.html">
+<link rel="alternate" hreflang="es" href="https://casilleroenlinea.com/index.html"><link rel="alternate" hreflang="en" href="https://casilleroenlinea.com/en.html"><link rel="alternate" hreflang="x-default" href="https://casilleroenlinea.com/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Casillero en Línea">
+<meta property="og:title" content="Tarifas y calculadora — Casillero en Línea">
+<meta property="og:description" content="Calculadora de peso volumétrico y facturable con tarifas de ejemplo editables. Estima tu envío internacional antes de comprar.">
+<meta property="og:url" content="https://casilleroenlinea.com/tarifas.html">
+<meta property="og:locale" content="es_CO">
+<meta property="og:image" content="https://casilleroenlinea.com/assets/img/og-casillero.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://casilleroenlinea.com/assets/img/og-casillero.jpg">
+<meta name="twitter:title" content="Tarifas y calculadora — Casillero en Línea">
+<meta name="twitter:description" content="Calculadora de peso volumétrico y facturable con tarifas de ejemplo editables. Estima tu envío internacional antes de comprar.">
+<meta name="theme-color" content="#23265e">
+<link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css?v=2">
+<script>(function(){try{var t=localStorage.getItem("cel-theme");if(t)document.documentElement.setAttribute("data-theme",t);else if(window.matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
+
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site"><div class="bar">
+<a class="logo" href="index.html" aria-label="Casillero en Línea — inicio"><img src="assets/img/logo-casillero.png" width="44" height="44" alt="Logo de Casillero en Línea: casilleros morado y amarillo"><span>Casillero en Línea<small>SOLUCIÓN LOGÍSTICA</small></span></a>
+<nav class="main" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="como-funciona.html">Cómo funciona</a><a href="tarifas.html" aria-current="page">Tarifas</a><a href="mercados.html">Dónde comprar</a><a href="prohibidos.html">Prohibidos</a><a href="prealerta.html">Prealerta / Rastreo</a><a href="preguntas-frecuentes.html">Preguntas frecuentes</a><a href="contacto.html">Contacto</a></nav>
+<button class="theme-btn" id="theme-toggle" type="button" aria-pressed="false">Tema oscuro</button>
+</div></header>
+<main id="contenido">
+
+<h1>Tarifas y calculadora de envío</h1>
+<p class="lede">Estima el costo de tu envío internacional. El flete se cobra por el <strong>peso facturable</strong>: el mayor entre el peso real y el peso volumétrico (largo × ancho × alto en cm ÷ divisor).</p>
+<p class="note"><span class="demo-tag">DEMO</span> Tarifas de ejemplo (demo) — confirmar con el operador antes de enviar. Ningún precio de esta página es una cotización final.</p>
+<div class="two">
+<form id="calc-form" aria-label="Calculadora de envío">
+<div class="frow">
+<div class="field"><label for="c-real">Peso real (kg)</label><input id="c-real" type="number" inputmode="decimal" min="0" step="0.01" value="2"></div>
+<div class="field"><label for="c-div">Divisor volumétrico</label><select id="c-div"><option value="5000" selected>5000 (aéreo común)</option><option value="6000">6000</option></select></div>
+</div>
+<div class="frow">
+<div class="field"><label for="c-l">Largo (cm)</label><input id="c-l" type="number" inputmode="decimal" min="0" step="0.1" value="40"></div>
+<div class="field"><label for="c-w">Ancho (cm)</label><input id="c-w" type="number" inputmode="decimal" min="0" step="0.1" value="30"></div>
+<div class="field"><label for="c-h">Alto (cm)</label><input id="c-h" type="number" inputmode="decimal" min="0" step="0.1" value="20"></div>
+</div>
+<div class="frow">
+<div class="field"><label for="c-rate">Tarifa por kg (USD, ejemplo editable)</label><input id="c-rate" type="number" inputmode="decimal" min="0" step="0.5" value="12"></div>
+<div class="field"><label for="c-base">Cargo base (USD, ejemplo editable)</label><input id="c-base" type="number" inputmode="decimal" min="0" step="0.5" value="5"></div>
+</div>
+<p class="muted">Puedes editar la tarifa por kg y el cargo base para comparar escenarios. Son valores de ejemplo, no la tarifa oficial del operador.</p>
+</form>
+<div class="result" aria-live="polite">
+<h2 style="margin-top:0">Tu estimación <span class="demo-tag">DEMO</span></h2>
+<p>Peso real: <strong id="r-real">—</strong><br>Peso volumétrico: <strong id="r-vol">—</strong><br>Peso facturable: <strong id="r-bill">—</strong></p>
+<p class="big" id="r-cost">—</p>
+<p id="r-msg" class="muted"></p>
+<p class="muted">No incluye impuestos, aranceles, seguro ni entrega local, que dependen de tu país y del valor declarado.</p>
+</div>
+</div>
+<h2>Tabla de tarifas de ejemplo</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Rango de peso facturable</th><th>Tarifa de ejemplo por kg (USD)</th><th>Nota</th></tr></thead>
+<tbody>
+<tr><td>Hasta 2 kg</td><td>$14,00</td><td>Demo</td></tr>
+<tr><td>2 a 5 kg</td><td>$12,00</td><td>Demo</td></tr>
+<tr><td>5 a 15 kg</td><td>$10,50</td><td>Demo</td></tr>
+<tr><td>Más de 15 kg</td><td>$9,00</td><td>Demo — cotizar volumen</td></tr>
+</tbody></table></div>
+<p class="note"><span class="demo-tag">DEMO</span> Tarifas de ejemplo (demo) — confirmar con el operador antes de enviar. Ningún precio de esta página es una cotización final.</p>
+<h2>¿Qué más puede cobrarse?</h2>
+<ul>
+<li><strong>Impuestos y aranceles</strong> de importación según la normativa de tu país y el valor declarado.</li>
+<li><strong>Seguro</strong> opcional sobre el valor de la mercancía.</li>
+<li><strong>Consolidación y reempaque</strong> si pides unir varios paquetes o reducir volumen.</li>
+<li><strong>Entrega local</strong> hasta tu ciudad o domicilio.</li>
+</ul>
+<p>Antes de comprar algo grande o pesado, confirma la tarifa vigente con el operador desde <a href="contacto.html">contacto</a>.</p>
+
+</main>
+<footer class="site"><div class="foot">
+<div><h3>Casillero en Línea</h3><p>Tu dirección de compra en Estados Unidos y el envío a tu país, explicado en español claro: cómo funciona, cuánto puede costar y qué no se puede enviar.</p></div>
+<div><h3>Servicio</h3><ul><li><a href="como-funciona.html">Cómo funciona</a></li><li><a href="tarifas.html">Tarifas y calculadora</a></li><li><a href="prealerta.html">Prealerta y rastreo</a></li><li><a href="prohibidos.html">Artículos prohibidos</a></li></ul></div>
+<div><h3>Ayuda</h3><ul><li><a href="mercados.html">Dónde comprar</a></li><li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="en.html">English</a></li></ul></div>
+<div><h3>Legal</h3><ul><li><a href="terminos.html">Términos del servicio</a></li><li><a href="privacidad.html">Privacidad</a></li></ul></div>
+</div>
+<div class="foot-bottom"><p>Fotografías de Pexels (Artem Podrez, Ron Lach, Reiner SCT, Jakub Zerdzicki, Vitaliy Izonin, Karolina Grabowska, Andrea Piacquadio y Athena); verificar licencia antes del lanzamiento. Logo e ilustraciones: activos del propietario.</p><p>Casillero en Línea es un operador independiente; no está afiliado a Amazon, eBay, Walmart ni a ninguna tienda o transportadora mencionada. Los nombres de tiendas pertenecen a sus propietarios. Los precios mostrados son de ejemplo (demo) y deben confirmarse con el operador antes de enviar. © 2026 Casillero en Línea.</p></div>
+</footer>
+<script src="assets/app.js?v=2" defer></script>
+</body>
+</html>

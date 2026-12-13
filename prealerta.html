@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prealerta y rastreo — Casillero en Línea</title>
+<meta name="description" content="Prealerta tu paquete (guardado local con resumen para copiar) y mira la demostración del rastreo con estados de ejemplo.">
+<link rel="canonical" href="https://casilleroenlinea.com/prealerta.html">
+<link rel="alternate" hreflang="es" href="https://casilleroenlinea.com/index.html"><link rel="alternate" hreflang="en" href="https://casilleroenlinea.com/en.html"><link rel="alternate" hreflang="x-default" href="https://casilleroenlinea.com/index.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Casillero en Línea">
+<meta property="og:title" content="Prealerta y rastreo — Casillero en Línea">
+<meta property="og:description" content="Prealerta tu paquete (guardado local con resumen para copiar) y mira la demostración del rastreo con estados de ejemplo.">
+<meta property="og:url" content="https://casilleroenlinea.com/prealerta.html">
+<meta property="og:locale" content="es_CO">
+<meta property="og:image" content="https://casilleroenlinea.com/assets/img/og-casillero.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://casilleroenlinea.com/assets/img/og-casillero.jpg">
+<meta name="twitter:title" content="Prealerta y rastreo — Casillero en Línea">
+<meta name="twitter:description" content="Prealerta tu paquete (guardado local con resumen para copiar) y mira la demostración del rastreo con estados de ejemplo.">
+<meta name="theme-color" content="#23265e">
+<link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/img/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/style.css?v=2">
+<script>(function(){try{var t=localStorage.getItem("cel-theme");if(t)document.documentElement.setAttribute("data-theme",t);else if(window.matchMedia("(prefers-color-scheme: dark)").matches)document.documentElement.setAttribute("data-theme","dark");}catch(e){}})();</script>
+
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="site"><div class="bar">
+<a class="logo" href="index.html" aria-label="Casillero en Línea — inicio"><img src="assets/img/logo-casillero.png" width="44" height="44" alt="Logo de Casillero en Línea: casilleros morado y amarillo"><span>Casillero en Línea<small>SOLUCIÓN LOGÍSTICA</small></span></a>
+<nav class="main" aria-label="Navegación principal"><a href="index.html">Inicio</a><a href="como-funciona.html">Cómo funciona</a><a href="tarifas.html">Tarifas</a><a href="mercados.html">Dónde comprar</a><a href="prohibidos.html">Prohibidos</a><a href="prealerta.html" aria-current="page">Prealerta / Rastreo</a><a href="preguntas-frecuentes.html">Preguntas frecuentes</a><a href="contacto.html">Contacto</a></nav>
+<button class="theme-btn" id="theme-toggle" type="button" aria-pressed="false">Tema oscuro</button>
+</div></header>
+<main id="contenido">
+
+<h1>Prealerta y rastreo</h1>
+<p class="lede">Prealerta tu paquete cuando la tienda lo despache: así se identifica rápido al llegar a bodega. El formulario guarda tus prealertas en este navegador y genera un resumen para copiar y compartir con el operador.</p>
+<div class="two">
+<form id="pre-form" aria-label="Formulario de prealerta">
+<div class="field"><label for="f-tienda">Tienda donde compraste</label><input id="f-tienda" required placeholder="Ej.: Amazon"></div>
+<div class="field"><label for="f-tracking">Número de rastreo de la tienda</label><input id="f-tracking" required placeholder="Ej.: 1Z…"></div>
+<div class="field"><label for="f-desc">Descripción del contenido</label><textarea id="f-desc" required placeholder="Ej.: 1 par de zapatos deportivos"></textarea></div>
+<div class="frow">
+<div class="field"><label for="f-valor">Valor declarado (USD)</label><input id="f-valor" type="number" inputmode="decimal" min="0" step="0.01" required></div>
+<div class="field"><label for="f-peso">Peso estimado (kg)</label><input id="f-peso" type="number" inputmode="decimal" min="0" step="0.01"></div>
+</div>
+<div class="field"><label for="f-ciudad">Ciudad de destino</label><input id="f-ciudad" required placeholder="Ej.: Bogotá"></div>
+<button class="btn btn-teal" type="submit">Guardar prealerta</button>
+<p id="pre-status" class="muted" aria-live="polite"></p>
+<div class="field"><label for="pre-summary">Resumen para copiar</label><textarea id="pre-summary" readonly placeholder="Aquí aparecerá el resumen de tu prealerta."></textarea></div>
+<button class="btn btn-outline" id="pre-copy" type="button">Copiar resumen</button>
+</form>
+<div>
+<h2 style="margin-top:0">Tus prealertas guardadas</h2>
+<p class="muted">Se guardan solo en este navegador (almacenamiento local). No se envían a ningún servidor desde esta página.</p>
+<div id="pre-list"></div>
+</div>
+</div>
+<figure><picture><source srcset="assets/img/cliente-con-telefono.webp" type="image/webp"><img src="assets/img/cliente-con-telefono.jpg" width="1200" height="787" alt="Cliente sonriendo mientras revisa su teléfono en la calle" loading="lazy" decoding="async"></picture><figcaption>Prealerta desde tu teléfono apenas la tienda despache. Foto: Andrea Piacquadio (Pexels).</figcaption></figure><h2>Rastreo de tu envío <span class="demo-tag">DEMOSTRACIÓN</span></h2>
+<p>Ingresa cualquier código para ver cómo se verá el rastreo. <strong>Es una demostración con estados de ejemplo; no muestra datos reales de paquetes.</strong></p>
+<form id="track-form" aria-label="Rastreo de demostración">
+<div class="frow"><div class="field"><label for="t-code">Código de rastreo</label><input id="t-code" placeholder="Ej.: CEL-000000"></div></div>
+<button class="btn btn-teal" type="submit">Ver rastreo (demo)</button>
+</form>
+<div id="track-result" hidden>
+<p class="note"><span class="demo-tag">DEMOSTRACIÓN</span> Estados de ejemplo para el código <strong id="track-code-echo"></strong>. No es información real de un envío.</p>
+<ol class="timeline">
+<li class="done"><strong>Prealerta registrada</strong><br><span class="muted">Ejemplo: la tienda despachó tu compra.</span></li>
+<li class="done"><strong>Recibido en bodega EE. UU.</strong><br><span class="muted">Ejemplo: paquete pesado y medido.</span></li>
+<li class="now"><strong>En tránsito internacional</strong><br><span class="muted">Ejemplo: vuelo hacia tu país.</span></li>
+<li><strong>En aduana</strong><br><span class="muted">Ejemplo: nacionalización e impuestos.</span></li>
+<li><strong>En reparto local</strong><br><span class="muted">Ejemplo: última milla hasta tu dirección.</span></li>
+<li><strong>Entregado</strong><br><span class="muted">Ejemplo: firma de recibido.</span></li>
+</ol>
+</div>
+
+</main>
+<footer class="site"><div class="foot">
+<div><h3>Casillero en Línea</h3><p>Tu dirección de compra en Estados Unidos y el envío a tu país, explicado en español claro: cómo funciona, cuánto puede costar y qué no se puede enviar.</p></div>
+<div><h3>Servicio</h3><ul><li><a href="como-funciona.html">Cómo funciona</a></li><li><a href="tarifas.html">Tarifas y calculadora</a></li><li><a href="prealerta.html">Prealerta y rastreo</a></li><li><a href="prohibidos.html">Artículos prohibidos</a></li></ul></div>
+<div><h3>Ayuda</h3><ul><li><a href="mercados.html">Dónde comprar</a></li><li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li><li><a href="contacto.html">Contacto</a></li><li><a href="en.html">English</a></li></ul></div>
+<div><h3>Legal</h3><ul><li><a href="terminos.html">Términos del servicio</a></li><li><a href="privacidad.html">Privacidad</a></li></ul></div>
+</div>
+<div class="foot-bottom"><p>Fotografías de Pexels (Artem Podrez, Ron Lach, Reiner SCT, Jakub Zerdzicki, Vitaliy Izonin, Karolina Grabowska, Andrea Piacquadio y Athena); verificar licencia antes del lanzamiento. Logo e ilustraciones: activos del propietario.</p><p>Casillero en Línea es un operador independiente; no está afiliado a Amazon, eBay, Walmart ni a ninguna tienda o transportadora mencionada. Los nombres de tiendas pertenecen a sus propietarios. Los precios mostrados son de ejemplo (demo) y deben confirmarse con el operador antes de enviar. © 2026 Casillero en Línea.</p></div>
+</footer>
+<script src="assets/app.js?v=2" defer></script>
+</body>
+</html>

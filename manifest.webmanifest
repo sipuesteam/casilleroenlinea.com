@@ -1,0 +1,65 @@
+{
+ "name": "Casillero en Línea",
+ "short_name": "Casillero",
+ "id": "https://casilleroenlinea.com/",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#23265e",
+ "theme_color": "#23265e",
+ "lang": "es",
+ "dir": "ltr",
+ "categories": [
+  "shopping",
+  "utilities"
+ ],
+ "description": "Casillero virtual y solución logística: compra en EE. UU. y recibe en tu país.",
+ "icons": [
+  {
+   "src": "assets/img/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/img/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/img/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Calculadora",
+   "short_name": "Tarifas",
+   "url": "tarifas.html",
+   "description": "Estima tu envío (tarifas demo)",
+   "icons": [
+    {
+     "src": "assets/img/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  },
+  {
+   "name": "Prealerta",
+   "short_name": "Prealerta",
+   "url": "prealerta.html",
+   "description": "Prealerta tu paquete",
+   "icons": [
+    {
+     "src": "assets/img/icon-192.png",
+     "sizes": "192x192",
+     "type": "image/png"
+    }
+   ]
+  }
+ ]
+}

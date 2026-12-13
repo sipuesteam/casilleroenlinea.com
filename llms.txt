@@ -1,0 +1,16 @@
+# Casillero en Línea
+
+> Casillero virtual y solución logística: dirección de compra en Estados Unidos para compradores de América Latina, con consolidación y envío internacional a su ciudad. Sitio en español (con landing en inglés).
+
+Precios en el sitio: tarifas de ejemplo (demo); confirmar con el operador antes de enviar. El rastreo mostrado es una demostración, no datos reales.
+
+## Páginas
+- [Inicio](https://casilleroenlinea.com/index.html): qué es el casillero, proceso en 4 pasos, planes de ejemplo.
+- [Cómo funciona](https://casilleroenlinea.com/como-funciona.html): proceso paso a paso y consejos.
+- [Tarifas y calculadora](https://casilleroenlinea.com/tarifas.html): peso volumétrico/facturable y estimación con tarifas demo editables.
+- [Dónde comprar](https://casilleroenlinea.com/mercados.html): tiendas de EE. UU. con enlaces directos, sin afiliados.
+- [Artículos prohibidos](https://casilleroenlinea.com/prohibidos.html): buscador de prohibidos/restringidos, guía general.
+- [Prealerta y rastreo](https://casilleroenlinea.com/prealerta.html): prealerta local con resumen copiable; rastreo de demostración.
+- [Preguntas frecuentes](https://casilleroenlinea.com/preguntas-frecuentes.html)
+- [Contacto](https://casilleroenlinea.com/contacto.html): canales oficiales en preparación.
+- [English](https://casilleroenlinea.com/en.html)
