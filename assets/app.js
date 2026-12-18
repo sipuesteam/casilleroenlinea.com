@@ -151,3 +151,6 @@ document.addEventListener("DOMContentLoaded",function(){
   }
 });
 }
+
+/* VoiceFlow chat widget loader (2026-12-18) */
+(function(){if(window.__vfChatLoader)return;window.__vfChatLoader=true;var s=document.createElement("script");s.src="/assets/chat-widget.js?v=1";s.defer=true;(document.body||document.documentElement).appendChild(s);})();

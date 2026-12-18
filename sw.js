@@ -1,8 +1,8 @@
 /* Casillero en Línea — service worker network-first. v1
    Sin recarga en la primera instalación: no hay listener de
    controllerchange ni location.reload(). */
-const CACHE = "cel-v2";
-const PRECACHE = ["index.html","como-funciona.html","tarifas.html","mercados.html","prohibidos.html","prealerta.html","preguntas-frecuentes.html","contacto.html","terminos.html","privacidad.html","en.html","offline.html","404.html","assets/style.css","assets/app.js","favicon.png","assets/img/logo-casillero.png","assets/img/casilleros-amarillos.png","assets/img/hero-casillero.webp","manifest.webmanifest","assets/img/icon-192.png","assets/img/icon-512.png"];
+const CACHE = "cel-v3";
+const PRECACHE = ["index.html","como-funciona.html","tarifas.html","mercados.html","prohibidos.html","prealerta.html","preguntas-frecuentes.html","contacto.html","terminos.html","privacidad.html","en.html","offline.html","404.html","assets/style.css","assets/app.js","/assets/chat-widget.js?v=1","favicon.png","assets/img/logo-casillero.png","assets/img/casilleros-amarillos.png","assets/img/hero-casillero.webp","manifest.webmanifest","assets/img/icon-192.png","assets/img/icon-512.png"];
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(PRECACHE)).then(() => self.skipWaiting()));
 });
